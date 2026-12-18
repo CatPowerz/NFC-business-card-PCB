@@ -14,3 +14,4 @@ The LED will light up, knowing that the NFC data has been transferred if you put
 
 Made in guide. I learned a lot about KiCad, hard program.
 
+![PCB 3D Preview](images/pcb-preview.png)
